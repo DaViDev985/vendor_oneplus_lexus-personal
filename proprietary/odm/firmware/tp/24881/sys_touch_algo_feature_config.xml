@@ -86,7 +86,7 @@
 				<range>0,512</range>
 			</param>
 			<param name="rowGain" type="u32" hint="">
-				<value>256,256,256,256,256,256,256,256,256,256,256,256,256,256,256,256,256,256,256,256</value>
+				<value>210,210,210,210,210,210,210,210,210,210,210,210,210,210,210,210,210,210,210,210</value>
 				<range>0,1000</range>
 			</param>
 
@@ -201,7 +201,7 @@
 			</param>
 
 			<param name="ROW_GAIN_EN" type="u32" hint="">
-				<value>0</value>
+				<value>1</value>
 				<range>0,1</range>
 			</param>
 
@@ -220,7 +220,7 @@
 				<range>0,1</range>
 			</param>
 			<param name="FILM_EN" type="u32" hint="">
-				<value>1</value>
+				<value>0</value>
 				<range>0,1</range>
 			</param>
 			<param name="GLOVE_EN" type="u32" hint="">
@@ -1012,7 +1012,7 @@
 				<range>0,1000</range>
 			</param>
 			<param name="gloveModePeakThd" type="u32" hint="">
-				<value>65</value>
+				<value>53</value>
 				<range>0,1000</range>
 			</param>
 		</modules>
